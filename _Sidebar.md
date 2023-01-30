@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/jared201/sirloin-design-system/wiki)

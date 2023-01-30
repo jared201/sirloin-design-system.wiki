@@ -14,5 +14,6 @@
 * Scheduler
 * Loaders
 * Datatable
+* Form
 
 That should be it for now as other features are added.
